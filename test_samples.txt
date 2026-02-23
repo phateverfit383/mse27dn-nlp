@@ -1,0 +1,53 @@
+============================================================
+TEST SAMPLE 1: High Match (~85-95%) — Python Backend Dev
+============================================================
+
+RESUME:
+Senior Python Developer with 6 years of experience building scalable web applications. Proficient in Django, Flask, PostgreSQL, and Redis. Designed RESTful APIs serving 2M+ daily requests at a fintech startup. Experience with Docker, CI/CD pipelines, and AWS (EC2, RDS, S3). Strong understanding of software design patterns and test-driven development. BS in Computer Science from UC Berkeley.
+
+JOB DESCRIPTION:
+We are looking for a Python Backend Developer with 4+ years of experience. You will design and maintain RESTful APIs using Django or Flask. Requirements: strong SQL skills (PostgreSQL preferred), experience with cloud platforms (AWS), Docker, and CI/CD. Familiarity with caching systems like Redis is a plus. You should be comfortable writing unit tests and working in an agile team.
+
+
+============================================================
+TEST SAMPLE 2: Medium Match (~40-60%) — Related but Different Stack
+============================================================
+
+RESUME:
+Frontend Engineer with 4 years of experience in React, TypeScript, and Next.js. Built responsive SPAs and e-commerce interfaces used by 500K+ users. Skilled in state management (Redux, Zustand), CSS-in-JS, and design systems. Experience with GraphQL, Webpack, and performance optimization. Contributed to open-source component libraries. BA in Interaction Design.
+
+JOB DESCRIPTION:
+Hiring a Full Stack Engineer proficient in Node.js and React. You will build and maintain both frontend and backend services. Requirements: 3+ years with JavaScript/TypeScript, experience with REST APIs, SQL databases, and cloud deployment. Knowledge of CI/CD and containerization is preferred.
+
+
+============================================================
+TEST SAMPLE 3: Low Match (~10-25%) — Completely Different Field
+============================================================
+
+RESUME:
+Licensed Registered Nurse (RN) with 8 years of clinical experience in emergency and critical care units. Certified in ACLS and PALS. Skilled in patient triage, IV administration, wound care, and electronic health record (EHR) systems. Managed a team of 5 nurses during night shifts. Compassionate communicator with a track record of high patient satisfaction scores. BSN from Johns Hopkins School of Nursing.
+
+JOB DESCRIPTION:
+We are looking for a Python Backend Developer with 4+ years of experience. You will design and maintain RESTful APIs using Django or Flask. Requirements: strong SQL skills (PostgreSQL preferred), experience with cloud platforms (AWS), Docker, and CI/CD.
+
+
+============================================================
+TEST SAMPLE 4: High Match (~80-90%) — Data Science Role
+============================================================
+
+RESUME:
+Data Scientist with 5 years of experience in machine learning and statistical modeling. Built recommendation engines and churn prediction models using Python, scikit-learn, XGBoost, and TensorFlow. Strong SQL skills for data extraction and transformation. Experience with A/B testing, experiment design, and deploying models to production via Flask APIs. Published 2 papers on NLP applications. MS in Statistics from Stanford.
+
+JOB DESCRIPTION:
+Seeking a Data Scientist to join our analytics team. You will develop predictive models, run A/B experiments, and deliver actionable insights. Requirements: proficiency in Python, scikit-learn, and SQL. Experience with deep learning frameworks (TensorFlow or PyTorch) and model deployment is a plus. MS in a quantitative field preferred.
+
+
+============================================================
+TEST SAMPLE 5: Low-Medium Match (~25-40%) — Adjacent Field
+============================================================
+
+RESUME:
+IT Support Specialist with 3 years of experience in hardware troubleshooting, network configuration, and helpdesk ticket management. Proficient in Windows Server, Active Directory, and basic scripting with PowerShell. Maintained 99.5% uptime for a 200-person office network. CompTIA A+ and Network+ certified.
+
+JOB DESCRIPTION:
+Hiring a DevOps Engineer with experience in Linux, Docker, Kubernetes, and CI/CD pipeline management. You will automate infrastructure provisioning using Terraform and Ansible. Strong scripting skills in Python or Bash required. Experience with AWS or GCP cloud environments is essential.

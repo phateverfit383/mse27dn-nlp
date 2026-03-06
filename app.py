@@ -17,10 +17,13 @@ import argparse
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from matcher import SemanticMatcher, DEFAULT_MODEL_PATH
+from matcher.hybrid_matcher import HybridMatcher
 
 app = Flask(__name__)
 CORS(app)
-matcher: SemanticMatcher = None  # initialised in main()
+
+
+matcher = HybridMatcher()
 
 
 @app.route("/health", methods=["GET"])
